@@ -9,13 +9,9 @@ class AdminController extends Controller
 {
     public function index()
     {
+        // dd(\Auth::user());
         return view('admin.index');
     }
 
-    public function manageUsers()
-    {
-        $users = User::all();
-        return view('admin.users', compact('users'));
-    }
 }
 

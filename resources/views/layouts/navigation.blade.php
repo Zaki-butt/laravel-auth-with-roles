@@ -18,13 +18,13 @@
 
                     <!-- Admin-only links -->
                     @role('admin')
-                        <x-nav-link :href="route('admin-panel')" :active="request()->routeIs('admin-panel')">
+                        <x-nav-link :href="route('admin.panel')" :active="request()->routeIs('admin.panel')">
                             {{ __('Admin Panel') }}
                         </x-nav-link>
                     @endrole
 
                     @role('user')
-                        <x-nav-link :href="route('user-panel')" :active="request()->routeIs('user-panel')">
+                        <x-nav-link :href="route('user.panel')" :active="request()->routeIs('user.panel')">
                             {{ __('User Panel') }}
                         </x-nav-link>
                     @endrole
